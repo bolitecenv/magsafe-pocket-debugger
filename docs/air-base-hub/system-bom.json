@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "value": "0R",
+      "package": "R_0603_1608Metric",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "R6"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "100k",
+      "package": "R_0603_1608Metric",
+      "quantity": 4,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "R3",
+            "R4",
+            "R8",
+            "R9"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "100nF",
+      "package": "C_0603_1608Metric",
+      "quantity": 13,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "C6",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C16",
+            "C18",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25",
+            "C26"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "10k",
+      "package": "R_0603_1608Metric",
+      "quantity": 5,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "R5",
+            "R23",
+            "R25",
+            "R30",
+            "R32"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "10uF",
+      "package": "C_0603_1608Metric",
+      "quantity": 3,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "C1",
+            "C3",
+            "C5"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "12MHz",
+      "package": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "Y1"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "18pF",
+      "package": "C_0603_1608Metric",
+      "quantity": 2,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "C19",
+            "C20"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "1k",
+      "package": "R_0603_1608Metric",
+      "quantity": 6,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "R10",
+            "R11",
+            "R12",
+            "R13",
+            "R20",
+            "R24"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "1uF",
+      "package": "C_0603_1608Metric",
+      "quantity": 4,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "C2",
+            "C4",
+            "C15",
+            "C17"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "27R",
+      "package": "R_0603_1608Metric",
+      "quantity": 2,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "R21",
+            "R22"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "33R",
+      "package": "R_0603_1608Metric",
+      "quantity": 8,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "R31",
+            "R33",
+            "R34",
+            "R35",
+            "R36",
+            "R37",
+            "R38",
+            "R39"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "5.1k",
+      "package": "R_0603_1608Metric",
+      "quantity": 2,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "R1",
+            "R2"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "AP2112K-3.3",
+      "package": "SOT-23-5",
+      "quantity": 2,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "U2",
+            "U3"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "BLUE_3V3",
+      "package": "LED_0603_1608Metric",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "D2"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "BOOTSEL/RESET",
+      "package": "SW_SPST_B3U-3000P",
+      "quantity": 2,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "SW1",
+            "SW2"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "GREEN_PWR",
+      "package": "LED_0603_1608Metric",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "D1"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "RED_5V",
+      "package": "LED_0603_1608Metric",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "D3"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "RP2040",
+      "package": "QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "U6"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "SN74LVC1T45DBV",
+      "package": "SOT-23-6",
+      "quantity": 2,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "U8",
+            "U9"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "SN74LVC2T45DCUR",
+      "package": "VSSOP-8_2.3x2mm_P0.5mm",
+      "quantity": 3,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "U10",
+            "U11",
+            "U12"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "TPS2051CDBV",
+      "package": "SOT-23-5",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "U4"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "TPS22929D",
+      "package": "SOT-23-6",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "U5"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "USB-C 16P",
+      "package": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "J1"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "USBLC6-2SC6",
+      "package": "SOT-23-6",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "U1"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "W25Q16JVSS",
+      "package": "SOIC-8_5.3x5.3mm_P1.27mm",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "U7"
+          ]
+        }
+      ]
+    },
+    {
+      "value": "YELLOW_ACT",
+      "package": "LED_0603_1608Metric",
+      "quantity": 1,
+      "boards": [
+        {
+          "id": "main",
+          "refs": [
+            "D4"
+          ]
+        }
+      ]
+    }
+  ]
+}
